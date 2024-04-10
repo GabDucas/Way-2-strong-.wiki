@@ -68,6 +68,12 @@ Donc, pour envoyer une commande en mode manuel, la première chose à faire est 
 
 > - Statique : 
 
+> - Curl : Le mode Curl permet de démontrer le mouvement de tous les joints. C'est un mode automatique qui n'a pas besoin de paramètres ou que quelqu'un 
+
+> -Calibration :5 
+
+### Graphique
+
 ## Bras:
 
 
