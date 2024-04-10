@@ -8,4 +8,4 @@ Nous sommes 6 étudiants de deuxième année de l'Université de Sherbrooke en g
 
 Vous pouvez désormais lire les prochaines pages pour suivre le guide d'installation et d'utilisation.
 
-Bonne installation
+Bonne installation!
