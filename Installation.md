@@ -50,15 +50,15 @@ Cette fenêtre est utile pour envoyer des commandes à l'exosquelette, sélectio
 
 Les modes moteurs sont :
 > - Manuel : Le mode manuel permet d'envoyer, à partir de l'interface, des commandes en angles qui permet de contrôler le bras. Les angles permis sont (en degré):
->>Épaule = -90 à +90
+>>Épaule = -89 à +89
  
->>Coude = 0 à +150(+150)
+>>Coude = 0 à +110
 
->>Poignet = -90 à +90
+>>Poignet = -74 à +74
 
 Les angles sont par rapport au zéro des joints. En gros, les angles ne s'additionnent pas.
 
-![image](https://github.com/GabDucas/Way-2-strong-/assets/157536676/acc713da-3c2a-43be-84ab-2dcb8efe1115)
+![image](https://github.com/GabDucas/Way-2-strong-/assets/157536676/b4f27bf8-684c-426d-be9f-44a68366f2b7)
 
 (Note : L'image ci-dessus montre les joints à leur position 0)
 
