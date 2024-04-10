@@ -58,7 +58,7 @@ Les modes moteurs sont :
 
 Les angles sont par rapport au zéro des joints. En gros, les angles ne s'additionnent pas.
 
-![image](https://github.com/GabDucas/Way-2-strong-/assets/157536676/b4f27bf8-684c-426d-be9f-44a68366f2b7)
+![schéma_angle](https://github.com/GabDucas/Way-2-strong-/assets/157536676/e6aeae2d-b0f2-4d82-8b26-8606a4d02f86)
 
 (Note : L'image ci-dessus montre les joints à leur position 0)
 
