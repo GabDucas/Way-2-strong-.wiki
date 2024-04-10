@@ -4,15 +4,70 @@ Vous trouverez ici les guides d'installation et d'utilisation du projet.
 
 ## Installation mécanique:
 
+# FÉLIX
+
 ## Installation informatique:
+L'équipe a décidé de choisir les logiciels PyCharm pour tout ce qui a trait à l'interface et ArduinoIDE pour toute la communication avec l'openCR (qui agit comme un Arduino).  
 
 ### Pycharm
-### Arduino IDE
-La première chose à faire pour préparer l'Arduino IDE est d'installer le package du openCR. 
-https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_release/package_opencr_index.json
+Pour l'installation du code sur Pycharm, il suffit seulement de télécharger le logiciel, puis de démarrer le code.
 
+### Arduino IDE
+La première chose à faire est d'installer les bonnes librairies. 
+> * RTOS
+> * Dynamixel2Arduino
+
+Une fois que ces librairies sont installées, il faut installer la librairie pour que l'ordinateur reconnaisse le openCR. Voici les étapes à suivre:
+
+> 1. Aller sur l'onglet _Files_ en haut à gauche. Un menu apparaitra. 
+
+> 2. Cliquer ensuite sur _Preferences_.
+
+> 3. Une page comme ceci va apparaitre.
+
+![image](https://github.com/GabDucas/Way-2-strong-/assets/157536676/638af766-a138-4330-9e24-83a765b36321)
+
+> 4. Copier le lien suivant dans la case _Additional boards manager URLs_ : https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_release/package_opencr_index.json 
+
+> (Note: Il devrait déjà avoir un élément écrit dans la case. Il est seulement possible d'en mettre un, donc il faut effacer le précédent lien.)
+
+> 5. Cliquer maintenant sur OK
+
+L'openCR devrait maintenant être reconnu. Pour s'assurer que le microcontrôleur est bel et bien détecté, brancher le openCR dans un port série et vérifier que l'ordinateur le détecte. 
+
+Si l'ordinateur le détecte bel et bien, l'installation sur Arduino IDE est bel et bien fini! Si non, vérifier que le lien est bel et bien dans l'encadré. Vérifier aussi que c'est le bon port que vous utilisez.
 
 # Guide d'utilisation
+Lorsque le bras est assemblé et que les codes sont téléversés, vous pouvez commencer à utiliser l'exosquelette. 
+
+> 1. Téléverser le code de l'ArduinoIDE dans le openCR. Si le téléversement n'a pas marché, essayer de débrancher et rebrancher le cable. Assurer-vous aussi que vous êtes sur le bon port série et que ArduinoIDE le reconnait. Une fois que le code est versé, assurer vous qu'il n'aille pas le _serial monitor_ d'ouvert. 
+> 2. Sur PyCharm, vous pouvez envoyer le code. Deux fenêtres devraient apparaître, soit l'interface et le graphique de la position du bras. S'il n'apparaissent pas, essayer de repartir le code.
 
 ## Interface:
+L'interface graphique contient deux fenêtres.
+### Fenêtre de commande
+Cette fenêtre est utile pour envoyer des commandes à l'exosquelette, sélectionner le mode ou pour monitorer les angles et couples des moteurs. Elle possède également un bouton d'urgence qui permet d'arrêter les moteurs en cas de problèmes.
+
+Les modes moteurs sont :
+> - Manuel : Le mode manuel permet d'envoyer, à partir de l'interface, des commandes en angles qui permet de contrôler le bras. Les angles permis sont (en degré):
+>>Épaule = -90 à +90
+ 
+>>Coude = 0 à +150(+150)
+
+>>Poignet = -90 à +90
+
+Les angles sont par rapport au zéro des joints. En gros, les angles ne s'additionnent pas.
+
+![image](https://github.com/GabDucas/Way-2-strong-/assets/157536676/acc713da-3c2a-43be-84ab-2dcb8efe1115)
+
+(Note : L'image ci-dessus montre les joints à leur position 0)
+
+Donc, pour envoyer une commande en mode manuel, la première chose à faire est d'avoir le mode manuel activé (avec les cases à cocher). Ensuite, il suffit d'entrée dans les cases les mesures d'angle pour un ou plusieurs moteurs, selon le besoin. Enfin, il faut appuyer sur le bouton _Envoie commande_.
+
+> - Anti-gravité : Le mode anti-gravité permet de contrer et d'aider un mouvement. Il contre la gravité et donc, lorsque le mode est activé, le bras est stationnaire.
+
+> - Statique : 
+
 ## Bras:
+
+
