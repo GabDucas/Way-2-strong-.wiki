@@ -1,5 +1,11 @@
 # Liste du matériel utilisé
 
-- openCR v1.0
-- 2 dynamixel (Lien pour la fiche technique:) 
-- 1 dynamixel (Lien pour la fiche technique:) 
+Voici la liste du matériel utilisé pour la construction de l'exosquelette : 
+* openCR v1.0 (Lien pour la fiche technique: https://emanual.robotis.com/docs/en/parts/controller/opencr10/)
+* dynamixel xl430-w250 (Lien pour la fiche technique: https://emanual.robotis.com/docs/en/dxl/x/xl430-w250/) 
+* dynamixel xm430-w350 (Lien pour la fiche technique: https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/) 
+* fils dynamixel X3P
+
+Il a aussi divers quincailleries qui permet de relier les différentes parties de l'exosquelette.
+
+Il est à noter qu'il va falloir une imprimante 3D, ainsi que des outils pour couper le bois. 
