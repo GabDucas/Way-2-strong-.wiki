@@ -49,28 +49,28 @@ L'interface graphique contient deux fenêtres.
 Cette fenêtre est utile pour envoyer des commandes à l'exosquelette, sélectionner le mode ou pour monitorer les angles et couples des moteurs. Elle possède également un bouton d'urgence qui permet d'arrêter les moteurs en cas de problèmes.
 
 Les modes moteurs sont :
-> - Manuel : Le mode manuel permet d'envoyer, à partir de l'interface, des commandes en angles qui permet de contrôler le bras. Les angles permis sont (en degré):
+* Manuel : Le mode manuel permet d'envoyer, à partir de l'interface, des commandes en angles qui permet de contrôler le bras. Les angles permis sont (en degré):
 >>Épaule = -89 à +89
  
 >>Coude = 0 à +110
 
 >>Poignet = -74 à +74
 
-Les angles sont par rapport au zéro des joints. En gros, les angles ne s'additionnent pas.
+> Les angles sont par rapport au zéro des joints. En gros, les angles ne s'additionnent pas.
 
-![schéma_angle](https://github.com/GabDucas/Way-2-strong-/assets/157536676/e6aeae2d-b0f2-4d82-8b26-8606a4d02f86)
+> ![schéma_angle](https://github.com/GabDucas/Way-2-strong-/assets/157536676/e6aeae2d-b0f2-4d82-8b26-8606a4d02f86)
 
-(Note : L'image ci-dessus montre les joints à leur position 0)
+> (Note : L'image ci-dessus montre les joints à leur position 0)
 
-Donc, pour envoyer une commande en mode manuel, la première chose à faire est d'avoir le mode manuel activé (avec les cases à cocher). Ensuite, il suffit d'entrée dans les cases les mesures d'angle pour un ou plusieurs moteurs, selon le besoin. Enfin, il faut appuyer sur le bouton _Envoie commande_.
+> Donc, pour envoyer une commande en mode manuel, la première chose à faire est d'avoir le mode manuel activé (avec les cases à cocher). Ensuite, il suffit d'entrée dans les cases les mesures d'angle pour un ou plusieurs moteurs, selon le besoin. Enfin, il faut appuyer sur le bouton _Envoie commande_.
 
-> - Anti-gravité : Le mode anti-gravité permet de contrer et d'aider un mouvement. Il contre la gravité et donc, lorsque le mode est activé, le bras est stationnaire.
+* Anti-gravité : Le mode anti-gravité permet de contrer et d'aider un mouvement. Il contre la gravité et donc, lorsque le mode est activé, le bras est stationnaire. Il y a aussi une assistance de levage. Quand, il y a un déplacement dans une direction, les moteurs vont forcer avec le mouvement. 
 
-> - Statique : 
+* Statique : Le mode statique ressemble à l'antigravité. La différence est que son but est de rester à sa place. Il n'y a donc pas d'assistance aux mouvements. 
 
-> - Curl : Le mode Curl permet de démontrer le mouvement de tous les joints. C'est un mode automatique qui n'a pas besoin de paramètres ou que quelqu'un 
+* Curl : Le mode Curl permet de démontrer le mouvement de tous les joints. C'est un mode automatique qui n'a pas besoin de paramètres externes. Il fait donc une boucle. 
 
-> -Calibration :5 
+* Calibration : Le bouton de calibration n'est pas un mode a proprement parlé. Il faut le faire à chaque réinitialisation du robot. Il peux être appelé qu'importe le moment sinon. Il prend environs 5 secondes à finir. Donc pour une bonne utilisation, il ne faut pas toucher le bras, ni envoyer d'autre commandes.
 
 ### Graphique
 
