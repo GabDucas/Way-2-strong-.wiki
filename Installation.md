@@ -12,11 +12,17 @@ L'équipe a décidé de choisir les logiciels PyCharm pour tout ce qui a trait �
 ### Pycharm
 Pour l'installation du code sur Pycharm, il suffit seulement de télécharger le logiciel, puis les librairies suivantes:
 >* Time
->* customtkinter, Serial, threading, Numpy, sys, pyqt5, pyqtgraph, collections). Une fois que cela est fait, il reste qu'à démarrer le code.
->* 
->* 
->* 
->* 
+>* customtkinter
+>* Serial
+>* threading
+>* Numpy
+>* sys
+>* pyqt5
+>* pyqtgraph
+>* collections
+
+Une fois que cela est fait, il reste qu'à démarrer le code.
+
 ### Arduino IDE
 La première chose à faire est d'installer les bonnes librairies. 
 > * RTOS
@@ -79,6 +85,5 @@ Les modes moteurs sont :
 
 ### Graphique
 
-## Bras:
-
+Lorsque le graphique apparait, il va y avoir des traits rouges en forme de bras qui montrent en temps réel le positionnement de l'exosquelette.
 
