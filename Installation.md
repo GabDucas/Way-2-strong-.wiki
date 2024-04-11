@@ -10,8 +10,13 @@ Vous trouverez ici les guides d'installation et d'utilisation du projet.
 L'équipe a décidé de choisir les logiciels PyCharm pour tout ce qui a trait à l'interface et ArduinoIDE pour toute la communication avec l'openCR (qui agit comme un Arduino).  
 
 ### Pycharm
-Pour l'installation du code sur Pycharm, il suffit seulement de télécharger le logiciel, puis de démarrer le code.
-
+Pour l'installation du code sur Pycharm, il suffit seulement de télécharger le logiciel, puis les librairies suivantes:
+>* Time
+>* customtkinter, Serial, threading, Numpy, sys, pyqt5, pyqtgraph, collections). Une fois que cela est fait, il reste qu'à démarrer le code.
+>* 
+>* 
+>* 
+>* 
 ### Arduino IDE
 La première chose à faire est d'installer les bonnes librairies. 
 > * RTOS
