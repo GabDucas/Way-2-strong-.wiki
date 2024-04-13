@@ -9,20 +9,6 @@ Vous trouverez ici les guides d'installation et d'utilisation du projet.
 ## Installation informatique:
 L'équipe a décidé de choisir les logiciels PyCharm pour tout ce qui a trait à l'interface et ArduinoIDE pour toute la communication avec l'openCR (qui agit comme un Arduino).  
 
-### Pycharm
-Pour l'installation du code sur Pycharm, il suffit seulement de télécharger les librairies suivantes:
->* Time
->* customtkinter
->* Serial
->* threading
->* Numpy
->* sys
->* pyqt5
->* pyqtgraph
->* collections
-
-Une fois que cela est fait, il ne reste qu'à démarrer le code.
-
 ### Arduino IDE
 La première chose à faire est d'installer les bonnes librairies. 
 > * RTOS
@@ -40,13 +26,30 @@ Une fois que ces librairies sont installées, il faut installer la librairie pou
 
 > 4. Copier le lien suivant dans la case _Additional boards manager URLs_ : https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_release/package_opencr_index.json 
 
-> (Note: Il devrait déjà avoir un élément écrit dans la case. Il est seulement possible d'en mettre un. Il faut donc effacer le précédent message.)
-
 > 5. Cliquer maintenant sur OK
 
 L'openCR devrait maintenant être reconnu. Pour s'assurer que le microcontrôleur est bel et bien détecté, brancher le openCR dans un port série et vérifier que l'ordinateur le détecte. 
 
 Si l'ordinateur le détecte bel et bien, l'installation sur Arduino IDE est finie! Sinon, vérifier que le lien est bel et bien dans l'encadré. Vérifier aussi que c'est le bon port que vous utilisez.
+
+Il est important de noter le port série qui va apparaître quand le microcontrôleur sera détecté. Cela va être utile pour l'installation du code sur PyCharm.
+
+### PyCharm
+Pour l'installation du code sur PyCharm, il suffit seulement de télécharger les librairies suivantes:
+
+>* Time
+>* customtkinter
+>* Serial
+>* threading
+>* Numpy
+>* sys
+>* pyqt5
+>* pyqtgraph
+>* collections
+
+Quand les librairies sont installées, dans la classe _gestionPort_, il faut modifier le port série (avec le port noté à l'étape précédente) pour qu'il corresponde au même port que le openCR dans ArduinoIDE. 
+
+Une fois que cela est fait, il ne reste qu'à démarrer le code.
 
 # Guide d'utilisation
 Lorsque le bras est assemblé et que les codes sont téléversés, vous pouvez commencer à utiliser l'exosquelette. 
