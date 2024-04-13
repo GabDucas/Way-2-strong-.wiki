@@ -10,7 +10,7 @@ Vous trouverez ici les guides d'installation et d'utilisation du projet.
 L'équipe a décidé de choisir les logiciels PyCharm pour tout ce qui a trait à l'interface et ArduinoIDE pour toute la communication avec l'openCR (qui agit comme un Arduino).  
 
 ### Pycharm
-Pour l'installation du code sur Pycharm, il suffit seulement de télécharger le logiciel, puis les librairies suivantes:
+Pour l'installation du code sur Pycharm, il suffit seulement de télécharger les librairies suivantes:
 >* Time
 >* customtkinter
 >* Serial
@@ -21,7 +21,7 @@ Pour l'installation du code sur Pycharm, il suffit seulement de télécharger le
 >* pyqtgraph
 >* collections
 
-Une fois que cela est fait, il reste qu'à démarrer le code.
+Une fois que cela est fait, il ne reste qu'à démarrer le code.
 
 ### Arduino IDE
 La première chose à faire est d'installer les bonnes librairies. 
@@ -40,24 +40,26 @@ Une fois que ces librairies sont installées, il faut installer la librairie pou
 
 > 4. Copier le lien suivant dans la case _Additional boards manager URLs_ : https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_release/package_opencr_index.json 
 
-> (Note: Il devrait déjà avoir un élément écrit dans la case. Il est seulement possible d'en mettre un, donc il faut effacer le précédent lien.)
+> (Note: Il devrait déjà avoir un élément écrit dans la case. Il est seulement possible d'en mettre un. Il faut donc effacer le précédent message.)
 
 > 5. Cliquer maintenant sur OK
 
 L'openCR devrait maintenant être reconnu. Pour s'assurer que le microcontrôleur est bel et bien détecté, brancher le openCR dans un port série et vérifier que l'ordinateur le détecte. 
 
-Si l'ordinateur le détecte bel et bien, l'installation sur Arduino IDE est bel et bien fini! Si non, vérifier que le lien est bel et bien dans l'encadré. Vérifier aussi que c'est le bon port que vous utilisez.
+Si l'ordinateur le détecte bel et bien, l'installation sur Arduino IDE est finie! Sinon, vérifier que le lien est bel et bien dans l'encadré. Vérifier aussi que c'est le bon port que vous utilisez.
 
 # Guide d'utilisation
 Lorsque le bras est assemblé et que les codes sont téléversés, vous pouvez commencer à utiliser l'exosquelette. 
 
-> 1. Téléverser le code de l'ArduinoIDE dans le openCR. Si le téléversement n'a pas marché, essayer de débrancher et rebrancher le cable. Assurer-vous aussi que vous êtes sur le bon port série et que ArduinoIDE le reconnait. Une fois que le code est versé, assurer vous qu'il n'aille pas le _serial monitor_ d'ouvert. 
-> 2. Sur PyCharm, vous pouvez envoyer le code. Deux fenêtres devraient apparaître, soit l'interface et le graphique de la position du bras. S'il n'apparaissent pas, essayer de repartir le code.
+> 1. Téléverser le code de l'ArduinoIDE dans le openCR. Si le téléversement n'a pas marché, essayer de débrancher et de rebrancher le câble. Assurez-vous aussi que vous êtes sur le bon port série et qu'ArduinoIDE le reconnaît. Une fois que le code est versé, assurer vous qu'il n'aille pas le _serial monitor_ d'ouvert. 
+
+> 2. Sur PyCharm, vous pouvez téléverser le code. Deux fenêtres devraient apparaître, soit l'interface et le graphique de la position du bras. S'il n'apparaissent pas, essayer de repartir le code.
 
 ## Interface:
 L'interface graphique contient deux fenêtres.
+
 ### Fenêtre de commande
-Cette fenêtre est utile pour envoyer des commandes à l'exosquelette, sélectionner le mode ou pour monitorer les angles et couples des moteurs. Elle possède également un bouton d'urgence qui permet d'arrêter les moteurs en cas de problèmes.
+Cette fenêtre est utile pour envoyer des commandes à l'exosquelette, sélectionner le mode ou pour afficher les angles et les couples des moteurs. Elle possède également un bouton d'urgence qui permet d'arrêter les moteurs en cas de problèmes.
 
 Les modes moteurs sont :
 * Manuel : Le mode manuel permet d'envoyer, à partir de l'interface, des commandes en angles qui permet de contrôler le bras. Les angles permis sont (en degré):
@@ -67,7 +69,7 @@ Les modes moteurs sont :
 
 >>Poignet = -74 à +74
 
-> Les angles sont par rapport au zéro des joints. En gros, les angles ne s'additionnent pas.
+> Les angles sont par rapport au zéro des joints. Par exemple, si le joint est à 45 degrés et que la commande envoyée est 15 degrés, le joint se déplacera à 15 degrés et non à 60.
 
 > ![schéma_angle](https://github.com/GabDucas/Way-2-strong-/assets/157536676/e6aeae2d-b0f2-4d82-8b26-8606a4d02f86)
 
@@ -75,15 +77,15 @@ Les modes moteurs sont :
 
 > Donc, pour envoyer une commande en mode manuel, la première chose à faire est d'avoir le mode manuel activé (avec les cases à cocher). Ensuite, il suffit d'entrée dans les cases les mesures d'angle pour un ou plusieurs moteurs, selon le besoin. Enfin, il faut appuyer sur le bouton _Envoie commande_.
 
-* Anti-gravité : Le mode anti-gravité permet de contrer et d'aider un mouvement. Il contre la gravité et donc, lorsque le mode est activé, le bras est stationnaire. Il y a aussi une assistance de levage. Quand, il y a un déplacement dans une direction, les moteurs vont forcer avec le mouvement. 
+* Anti-gravité : Le mode anti-gravité permet d'aider les mouvements. Il contre la gravité et donc, lorsque le mode est activé, soulever une charge ne devrait pas être ressentie. C'est donc une assistance de levage. Quand il y a un déplacement dans une direction, les moteurs vont forcer avec le mouvement. 
 
-* Statique : Le mode statique ressemble à l'antigravité. La différence est que son but est de rester à sa place. Il n'y a donc pas d'assistance aux mouvements. 
+* Statique : Le mode statique ressemble à l'antigravité. La différence est qu'il n'offre pas d'assistance aux mouvements. Il reste donc immobile lorsqu'il est statique, mais n'offre aucune assistance lorsque le bras bouge. 
 
-* Curl : Le mode Curl permet de démontrer le mouvement de tous les joints. C'est un mode automatique qui n'a pas besoin de paramètres externes. Il fait donc une boucle. 
+* Levée de poids: Le mode Levée de poids permet de démontrer le mouvement de tous les joints. C'est un mode automatique qui n'a pas besoin de paramètres externes. Il fait donc une boucle. 
 
-* Calibration : Le bouton de calibration n'est pas un mode a proprement parlé. Il faut le faire à chaque réinitialisation du robot. Il peux être appelé qu'importe le moment sinon. Il prend environs 5 secondes à finir. Donc pour une bonne utilisation, il ne faut pas toucher le bras, ni envoyer d'autre commandes.
+* Calibration : Le bouton de calibration n'est pas un mode à proprement parler. Il faut le faire à chaque réinitialisation du robot. Il peut être rappelé à n'importe quel moment. Il prend environ cinq secondes à finir. Donc, pour une bonne utilisation, il ne faut pas toucher le bras, ni envoyer d'autre commande.
 
 ### Graphique
 
-Lorsque le graphique apparait, il va y avoir des traits rouges en forme de bras qui montrent en temps réel le positionnement de l'exosquelette.
+Lorsque le graphique apparaît, un bras, composé de lignes rouges, permet de voir en temps réel la position du bras. 
 
