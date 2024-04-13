@@ -6,6 +6,6 @@ Voici la liste du matériel utilisé pour la construction de l'exosquelette :
 * dynamixel xm430-w350 (Lien pour la fiche technique: https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/) 
 * fils dynamixel X3P
 
-Il a aussi divers quincailleries qui permet de relier les différentes parties de l'exosquelette.
+Il y a aussi diverses quincailleries qui permettent de relier les différentes parties de l'exosquelette.
 
 Il est à noter qu'il va falloir une imprimante 3D, ainsi que des outils pour couper le bois. 
