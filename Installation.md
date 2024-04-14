@@ -33,8 +33,9 @@ Images du joint du coude
 
 ### 2. Liaison des joints
 
-![lien](https://github.com/GabDucas/Way-2-strong-/assets/166640724/6c2b4d76-7ecf-4991-918e-e6a1c43a7cb5)
-![relationjointjoint](https://github.com/GabDucas/Way-2-strong-/assets/166640724/e3ceaef8-9737-4bc4-a987-411ef5115672)
+![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/714c2551-3528-45c1-959d-9f31f20d188e)
+![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/3e8f5b11-f4ce-4f88-b1a5-d0986650d007)
+
 
 Images de la liaison entre l'épaule et le coude en CAD et en réalité (les vis et écrous ne sont pas présents sur le CAD)
 
@@ -54,6 +55,53 @@ Images de la liaison entre l'épaule et le coude en CAD et en réalité (les vis
 
 ### 3. Installation du faux bras
 
+![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/04416dad-8ffa-4425-ac95-d9ca75d900cb)
+![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/a635da1f-5987-432e-905a-19d18aae6a54)
+![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/bd00b65f-fc67-4ef8-a81f-c2580d4d40c0)
+
+Images du faux bras en CAD et en vrai
+
+3.1. Imprimer la main du faux bras en 3D.
+
+3.2. Fabriquer les autres pièces du faux bras en bois.
+
+3.2. Relier les différentes parties par des vis #12-24 avec un écrou de blocage au bout et insérer des rondelles au besoin.
+
+3.3. Visser le faux bras à la tige de la base comme illustré sur les images plus haut.
+
+3.3. Découper un trou sur 2 sangles en velcro.
+
+3.4. Insérer les velcro par leur trou sur une vis plus longue qui sert à relier le joint de l'épaule et du coude comme sur la première image ci-haut.
+
+3.5. Ajouter un écrou et un écrou de blocage de chaque côté afin de tenir en place les velcros sur la vis.
+
+3.6. Attacher les 2 velrcos ensemble autour du faux bras.
+
+3.7. Répéter les étapes 3.3. à 3.6. pour l'avant-bras et la main.
+
+### 4. Finalisation
+
+![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/7a71547b-9ccd-4b58-a139-0d883faec755)
+
+Image montrant la bandelette protectrice en TPU
+
+4.1. Ajouter une bandelette en TPU sur le dessus du joint du coude comme sur l'image (plastique bleu) ci-haut afin qu'aucun doigt ne puisse s'y coincer.
+
+4.2. Imprimer en PLA le boitier pour le OpenCr et imprimer en TPU le couvercle du boitier.
+
+4.3. Visser le boitier dans la base avec des vis à bois.
+
+4.4. Placer le OpenCr dans le boitier.
+
+4.5. Connecter les fils nécessaires (moteurs, OpenCr, source, ordinateur).
+
+4.6. Ajouter des tie wraps afin de garder les fils compactes et donner un aspect plus esthétique.
+
+4.7. L'assemblage est terminé, il devrait ressembler à l'image ci-bas.
+
+![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/6505a01f-860c-4571-a939-0bde28701490)
+
+Image de l'assemblage complet terminé
 
 
 ## Installation informatique:
