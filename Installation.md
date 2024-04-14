@@ -3,7 +3,16 @@ Vous trouverez ici les guides d'installation et d'utilisation du projet.
 # Guide d'installation
 
 ## Installation mécanique:
-
+![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/ba385e77-0f51-4605-bea7-cbdc8a6c7800)
+1. Coller la pièce adaptative moteur-arbre à l'arbre de transmission avec de la krazy glue.
+2. Visser la pièce adaptative moteur-arbre au moteur avec au minimum 2 vis M2 de 5mm de longueur.
+3. Insérer un insert dans le trou indiqué sur la pièce rotative.
+4. Placer le palier lisse dans la section du bas de la pièce statique.
+5. Placer la pièce rotative dans la section centrale de la pièce statique.
+6. Insérer le moteur sur le dessus de la pièce staique de façon à ce que l'arbre de transmission soit insérée dans la pièce rotative et le palier lisse.
+7. Visser le moteur à la pièce statique par les trous oblongs avec 4 vis M2.5 de 6mm de longueur.
+8. Visser une vis M2.5 de 10mm de longueur dans l'insert de la pièce rotative afin de serrer l'arbre de transmission à la pièce rotative.
+9. Répéter les étapes 1 à 8 pour les joints de l'épaule et du coude.
 # FÉLIX
 
 ## Installation informatique:
