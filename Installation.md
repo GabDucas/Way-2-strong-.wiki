@@ -4,10 +4,13 @@ Vous trouverez ici les guides d'installation et d'utilisation du projet.
 
 ## Installation mécanique:
 
+Pour toutes les dimensions des pièces, aller voir les fichiers Solidworks du GitHub.
+
 ### 1. Assemblage des joints
 
 ![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/ba385e77-0f51-4605-bea7-cbdc8a6c7800) 
 ![image](https://github.com/GabDucas/Way-2-strong-/assets/166640724/9ed9df9a-237d-4402-8a4f-ab9dc79cd927)
+
 Images du joint du coude
 
 1.1. Coller la pièce adaptative moteur-arbre à l'arbre de transmission avec de la krazy glue.
@@ -26,11 +29,32 @@ Images du joint du coude
 
 1.8. Visser une vis M2.5 de 10mm de longueur dans l'insert de la pièce rotative afin de serrer l'arbre de transmission à la pièce rotative.
 
-1.9. Répéter les étapes 1 à 8 pour les joints de l'épaule et du coude.
+1.9. Répéter les étapes 1.1. à 1.8. pour les joints de l'épaule et du coude.
 
 ### 2. Liaison des joints
 
-2.1. Découper les pièces en bois situées 
+![lien](https://github.com/GabDucas/Way-2-strong-/assets/166640724/6c2b4d76-7ecf-4991-918e-e6a1c43a7cb5)
+![relationjointjoint](https://github.com/GabDucas/Way-2-strong-/assets/166640724/e3ceaef8-9737-4bc4-a987-411ef5115672)
+
+Images de la liaison entre l'épaule et le coude en CAD et en réalité (les vis et écrous ne sont pas présents sur le CAD)
+
+2.1. Découper la pièce en bois situées entre le joint de l'épaule et du coude comme sur les images.
+
+2.2. Percer les trous vis-à-vis ceux de la pièce rotative et ceux de la pièce statique des 2 joints à lier.
+
+2.3. Ajouter 4 vis #6-32 avec des rondelles au besoin dans les trous appropriés avec 4 écrous de blocage pour garder l'assemblage serré.
+
+2.4. Répéter les étapes 2.1. à 2.3. pour lier le coude et le poignet.
+
+2.5. Percer 2 trous de grandeur 9/64po en haut de la tige de la base.
+
+2.6. Visser 2 vis #6-32 dans les trous de la pièce statique de l'épaule à travers les 2 trous percés à l'étape 2.5., puis serrer avec 2 écrous de blocage.
+
+2.7. À cette étape, l'exosquelette devrait être assemblé et accroché sur la base.
+
+### 3. Installation du faux bras
+
+
 
 ## Installation informatique:
 L'équipe a décidé de choisir les logiciels PyCharm pour tout ce qui a trait à l'interface et ArduinoIDE pour toute la communication avec l'openCR (qui agit comme un Arduino).  
